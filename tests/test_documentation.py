@@ -125,7 +125,7 @@ def test_explicit_staging_smoke_uses_only_public_apis(wav_file, websocket_server
                             "contract": "typed-decisions-v1",
                             "capabilities": {"question_types": ["choice"], "max_questions": 1},
                         }
-                        for name in ("tazo-large", "tazo-small")
+                        for name in ("tazo-large",)
                     ]
                 },
             )
